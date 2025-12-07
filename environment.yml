@@ -1,7 +1,6 @@
 name: quarto-python
 channels:
   - conda-forge
-  - defaults
 dependencies:
   - altair=5.1.2
   - click=8.1.7
